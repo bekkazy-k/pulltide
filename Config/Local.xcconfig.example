@@ -1,0 +1,4 @@
+// Copy this file to Local.xcconfig. Git ignores the copy.
+// A stable signature keeps Keychain and notification permissions between builds.
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+CODE_SIGN_IDENTITY = Apple Development
